@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "updatedOn": "2026-12-21",
+  "effectiveFrom": "2026-10-01",
+  "effectiveTo": "2026-12-31",
+  "source": "Ministry of Finance OM F.No.1/4/2019-NS dated 30.09.2026",
+  "rates": [
+    {
+      "id": "ppf",
+      "name": "Public Provident Fund (PPF)",
+      "group": "Post Office",
+      "rate": 7.1,
+      "compounding": "Yearly"
+    },
+    {
+      "id": "ssy",
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "group": "Post Office",
+      "rate": 8.2,
+      "compounding": "Yearly"
+    },
+    {
+      "id": "scss",
+      "name": "Senior Citizens Savings Scheme (SCSS)",
+      "group": "Post Office",
+      "rate": 8.2,
+      "compounding": "Paid quarterly"
+    },
+    {
+      "id": "nsc",
+      "name": "National Savings Certificate (NSC)",
+      "group": "Post Office",
+      "rate": 7.7,
+      "compounding": "Yearly"
+    },
+    {
+      "id": "kvp",
+      "name": "Kisan Vikas Patra (KVP)",
+      "group": "Post Office",
+      "rate": 7.5,
+      "compounding": "Yearly",
+      "note": "Doubles in 115 months"
+    },
+    {
+      "id": "pomis",
+      "name": "Post Office Monthly Income Scheme",
+      "group": "Post Office",
+      "rate": 7.4,
+      "compounding": "Paid monthly"
+    },
+    {
+      "id": "potd1",
+      "name": "Post Office Time Deposit, 1 year",
+      "group": "Post Office",
+      "rate": 6.9,
+      "compounding": "Quarterly"
+    },
+    {
+      "id": "potd2",
+      "name": "Post Office Time Deposit, 2 years",
+      "group": "Post Office",
+      "rate": 7.0,
+      "compounding": "Quarterly"
+    },
+    {
+      "id": "potd3",
+      "name": "Post Office Time Deposit, 3 years",
+      "group": "Post Office",
+      "rate": 7.1,
+      "compounding": "Quarterly"
+    },
+    {
+      "id": "potd5",
+      "name": "Post Office Time Deposit, 5 years",
+      "group": "Post Office",
+      "rate": 7.5,
+      "compounding": "Quarterly"
+    },
+    {
+      "id": "pord",
+      "name": "Post Office Recurring Deposit, 5 years",
+      "group": "Post Office",
+      "rate": 6.7,
+      "compounding": "Quarterly"
+    },
+    {
+      "id": "posb",
+      "name": "Post Office Savings Account",
+      "group": "Post Office",
+      "rate": 4.0,
+      "compounding": "Yearly"
+    },
+    {
+      "id": "epf",
+      "name": "Employees' Provident Fund (EPF)",
+      "group": "Provident Fund",
+      "rate": 8.25,
+      "compounding": "Yearly",
+      "note": "For 2025-26, declared by EPFO"
+    }
+  ]
+}
