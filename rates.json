@@ -97,6 +97,14 @@
       "rate": 8.25,
       "compounding": "Yearly",
       "note": "For 2025-26, declared by EPFO"
+    },
+    {
+      "id": "frsb",
+      "name": "RBI Floating Rate Savings Bond",
+      "group": "Bonds",
+      "rate": 8.05,
+      "compounding": "Paid half-yearly",
+      "note": "NSC rate + 0.35%, reset 1 Jan and 1 Jul by RBI"
     }
   ]
 }
